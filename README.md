@@ -6,7 +6,7 @@ Understanding customer purchasing behavior is essential for improving business p
 
 **Retail Customer Intelligence & Behavioral Analytics** is an end-to-end data analytics project focused on analyzing customer shopping patterns, purchasing preferences, revenue trends, product performance, and subscription behavior.
 
-The project uses **Python, Pandas, PostgreSQL, and Power BI** to transform raw shopping transaction data into meaningful business insights and actionable recommendations.
+The project uses **Python, Pandas, MySQL, and Power BI** to transform raw shopping transaction data into meaningful business insights and actionable recommendations.
 
 ## Business Objectives
 
@@ -37,7 +37,7 @@ The dataset contains **3,900 purchase records and 18 columns**, covering custome
 |---|---|
 | Python | Data analysis and preprocessing |
 | Pandas | Data manipulation and cleaning |
-| PostgreSQL | Database integration and SQL analysis |
+| MySQL | Database management and storage |
 | SQL | Business queries and insight extraction |
 | Power BI | Interactive dashboard development |
 | Jupyter Notebook | Exploratory data analysis |
@@ -53,9 +53,9 @@ The dataset contains **3,900 purchase records and 18 columns**, covering custome
 - Created an `age_group` feature to analyze customer demographics.
 - Created a `purchase_frequency_days` feature.
 - Checked redundant columns and removed `promo_code_used`.
-- Connected Python with PostgreSQL and loaded the cleaned dataset.
+- Connected Python with MySQL and loaded the cleaned dataset for further analysis.
 
-### 2. Business Data Analysis – PostgreSQL
+### 2. Business Data Analysis – MySQL
 
 Performed SQL analysis to answer important business questions:
 
@@ -115,7 +115,8 @@ Developed an interactive Power BI dashboard to present key business metrics and 
 - Exploratory Data Analysis (EDA)
 - Feature Engineering
 - Python & Pandas
-- PostgreSQL & SQL Queries
+- MySQL & SQL Queries
+- Database Integration
 - Business Intelligence
 - Power BI Dashboard Development
 - Data Visualization
@@ -123,14 +124,14 @@ Developed an interactive Power BI dashboard to present key business metrics and 
 
 ## Conclusion
 
-This project demonstrates an end-to-end data analytics workflow, starting from raw customer shopping data and progressing through data cleaning, exploratory analysis, SQL-based business investigation, and interactive Power BI visualization.
+This project demonstrates an end-to-end data analytics workflow, starting from raw customer shopping data and progressing through data cleaning, exploratory analysis, MySQL-based business investigation, and interactive Power BI visualization.
 
 The resulting insights help understand customer preferences, purchasing behavior, revenue distribution, and loyalty patterns, supporting more informed and data-driven retail business decisions.
 
 ---
 
-**Project Title:** Retail Customer Intelligence & Behavioral Analytics
+**Project Name:** Retail-Customer-Intelligence-Behavioral-Analytics
 
 **Domain:** Retail Analytics | Customer Behavior Analytics
 
-**Tools:** Python | Pandas | SQL | Power BI
+**Technologies:** Python | Pandas | MySQL | SQL | Power BI
